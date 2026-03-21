@@ -10,6 +10,7 @@ license=(
 )
 depends=('glibc')
 makedepends=('meson')
+provides=('liblz4.so')
 source=(https://github.com/lz4/lz4/releases/download/v${pkgver}/${pkgname}-${pkgver}.tar.gz)
 sha256sums=(537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b)
 
